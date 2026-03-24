@@ -1,0 +1,3 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --navy: #0a0f1e; --accent: #1e6bff; --text: #e8edf5; --muted: #8a95a8; }
+body { font-family: 'DM Sans', sans-serif; background: var(--navy); color: var(--text); }
